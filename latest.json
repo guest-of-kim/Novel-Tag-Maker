@@ -1,19 +1,19 @@
 {
-  "latestVersion": "3.4.0",
+  "latestVersion": "3.5.0",
   "downloadUrl": "https://guest-of-kim.github.io/Novel-Tag-Maker/",
   "releaseNotes": [
-    "최종 결과를 복사하면 오늘 날짜와 해시태그가 한 줄로 복사됩니다.",
-    "추천 태그를 762개로 확장하고 가나다순 다음 ABC순으로 정렬했습니다."
+    "태그를 글자나 초성으로 실시간 검색하고 검색 결과 안에서 추천받을 수 있습니다.",
+    "온라인 추첨과 리롤에서 룰렛이 멈춘 태그와 최종 결과가 달라지는 문제를 수정했습니다."
   ],
   "publishedAt": "2027-01-01",
-  "installer": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v3.4.0/NovelTagMaker-3.4.0-x64.exe",
-  "version": "3.4.0",
-  "notes": "최종 결과를 복사하면 오늘 날짜와 해시태그가 한 줄로 복사됩니다.\n추천 태그를 762개로 확장하고 가나다순 다음 ABC순으로 정렬했습니다.",
+  "installer": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v3.5.0/NovelTagMaker-3.5.0-x64.exe",
+  "version": "3.5.0",
+  "notes": "태그를 글자나 초성으로 실시간 검색하고 검색 결과 안에서 추천받을 수 있습니다.\n온라인 추첨과 리롤에서 룰렛이 멈춘 태그와 최종 결과가 달라지는 문제를 수정했습니다.",
   "pub_date": "2027-01-01T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v3.4.0/NovelTagMaker-3.4.0-x64.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHBVVlRTdjRzS08yVm15QXpvM055dHNUTFZoay9lNVhSOU1JU20yZCtSc2tZZEFOSW5FRHpmUUc2SWNUOXlBaGQxSVRhV1VPK2ZGWExWQ1lOY2xrS3RCckpyNmR5RUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA5NzE4CWZpbGU6656c642kIO2DnOq3uCDshozshKQg7LaU7LKo6riwIDJfMy40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjMuNC4wCnZTcS81b3dqNGpoWlVEZlZGNzEwdTJQd1FqTmhUUnZTS3ZuSjZIZ0lkZFdHTFM4Y3JoUmNzNGk3ZHJIb0tCMUFpUWZyZEtna1pwM01KQnlESmd5L0NBPT0K"
+      "url": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v3.5.0/NovelTagMaker-3.5.0-x64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHBVVlRTdjRzS0xROHpldHVHNnBkMmlJaWc2ZkhNdWJlRnYwWGI5N0VqNXN4YWhKd08zc0doamJBQUh0T0dUWEdaRm1jTFJzcmF2bGxHQlA5SW9JUEZUamlCRkNFK3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODEwMjc3CWZpbGU6656c642kIO2DnOq3uCDshozshKQg7LaU7LKo6riwIDJfMy41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjMuNS4wCmg0RHNWa05xZkxrL0dEc1NjUGNjNyt2SHBNUWJWNGFtNmE2NVlJQ0M5Y1U0cS9aWUE5WUZ3VWdxNGhXaFBsS1A1V3lsb21IZThLanpMdzlTcHZlbkFRPT0K"
     }
   }
 }
