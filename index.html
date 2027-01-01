@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>랜덤 태그 소설 추첨기 · Windows 다운로드</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1040px;padding:4vw;color:#f4f5fb;background:radial-gradient(ellipse at 80% 20%,#243350,transparent 55%),#101321;font:16px/1.8 "Malgun Gothic",sans-serif;word-break:keep-all}
+header,footer{display:flex;justify-content:space-between;color:#a7aec5;padding:16px 0;border-bottom:1px solid #ffffff21;font-size:14px}
+main,section{display:grid;grid-template-columns:1.25fr 1fr;gap:5%;align-items:center;padding:64px 0}
+h1{font-size:clamp(38px,5vw,64px);letter-spacing:-.065em;line-height:1.17;margin:16px 0}p,li{color:#bfcae0}b{color:#72e5e8}a{display:inline-block;background:#72e5e8;color:#101321;text-decoration:none;border-radius:14px;padding:14px 24px;font-weight:900;margin-top:16px}a:hover{background:#d4f27a}
+article{padding:26px;border-radius:24px;background:#191e31;border:1px solid #ffffff20;box-shadow:0 20px 60px #0003}
+article div{background:#222b45;color:#72e5e8;border-left:4px solid;border-radius:10px;padding:12px 16px;margin:14px 0;display:flex;align-items:center;justify-content:space-between;font-size:21px;font-weight:bold}
+article div:nth-of-type(2){color:#ff97be}article div:last-child{color:#d4f27a}small{font-size:14px;color:#b6bfd8}
+section{align-items:start;border-top:1px solid #ffffff21;padding:20px 0}ol,ul{padding-left:22px}
+@media(max-width:730px){main,section{grid-template-columns:1fr;gap:24px;padding:30px 0}body{padding:6vw}}
+</style>
+<header><b>Novel Tag Maker</b><span>Windows 10 / 11 · x64</span></header>
+<main><div><b id="version"></b><h1>랜덤 태그<br>소설 추첨기</h1>
+<p>1~6명이 각자 태그를 2~6개씩 적고 룰렛을 돌려 보세요. 한 사람당 하나씩 뽑힌 태그로 이야기를 시작하세요.</p>
+<a download id="download">Windows 설치 파일 받기 ↓</a></div>
+<article><small>추첨 결과 예시　·　3 / 3 완료</small>
+<div><small>참가자 1</small>유령 열차</div><div><small>참가자 2</small>시간 루프</div><div><small>참가자 3</small>우연한 공범</div></article></main>
+<section><div><h2>설치 및 실행</h2><ol><li>Windows 설치 파일을 내려받아 실행하세요.</li><li>설치 위치와 바로가기 옵션을 선택하세요.</li><li>시작 메뉴에서 ‘랜덤 태그 소설 추첨기’를 여세요.</li></ol></div>
+<div><h2>업데이트 내역</h2><small id="date"></small><ul id="notes"></ul></div></section>
+<footer>이름과 태그는 내 컴퓨터에서만 처리합니다. 인터넷 없이도 추첨할 수 있습니다.</footer>
+<script src="version.js"></script><script>
+const r=window.release
+document.querySelector('#version').textContent='최신 버전  v'+r.latestVersion
+document.querySelector('#date').textContent=r.publishedAt+' · v'+r.latestVersion
+document.querySelector('#download').href=r.installer
+for(const note of r.releaseNotes){const item=document.createElement('li');item.textContent=note;document.querySelector('#notes').append(item)}
+</script></html>
