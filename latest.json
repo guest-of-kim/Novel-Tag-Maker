@@ -1,20 +1,20 @@
 {
-  "latestVersion": "3.2.0",
+  "latestVersion": "3.3.0",
   "downloadUrl": "https://guest-of-kim.github.io/Novel-Tag-Maker/",
   "releaseNotes": [
-    "온라인 방 하단에서 채팅할 수 있습니다. 최근 50개 메시지는 방이 닫히면 삭제됩니다.",
-    "모두 같은 시작 시각에 실제 태그가 돌아가는 룰렛을 봅니다. 함께할 사람 모두 3.2.0으로 업데이트해 주세요.",
-    "리롤 투표는 한 태그에만 가능합니다. 다시 눌러 취소한 뒤 다른 태그를 선택하세요."
+    "닉네임 입력을 분리하고 방 만들기를 코드 입력 앞에 배치했습니다.",
+    "온라인 방에서 다른 참가자의 포인터와 닉네임이 각자 다른 색으로 표시됩니다.",
+    "태그나 채팅을 입력하는 동안 포인터가 회전하는 원으로 바뀝니다. 포인터를 보려면 함께하는 분들도 3.3.0으로 업데이트하세요."
   ],
   "publishedAt": "2027-01-01",
-  "installer": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v3.2.0/NovelTagMaker-3.2.0-x64.exe",
-  "version": "3.2.0",
-  "notes": "온라인 방 하단에서 채팅할 수 있습니다. 최근 50개 메시지는 방이 닫히면 삭제됩니다.\n모두 같은 시작 시각에 실제 태그가 돌아가는 룰렛을 봅니다. 함께할 사람 모두 3.2.0으로 업데이트해 주세요.\n리롤 투표는 한 태그에만 가능합니다. 다시 눌러 취소한 뒤 다른 태그를 선택하세요.",
+  "installer": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v3.3.0/NovelTagMaker-3.3.0-x64.exe",
+  "version": "3.3.0",
+  "notes": "닉네임 입력을 분리하고 방 만들기를 코드 입력 앞에 배치했습니다.\n온라인 방에서 다른 참가자의 포인터와 닉네임이 각자 다른 색으로 표시됩니다.\n태그나 채팅을 입력하는 동안 포인터가 회전하는 원으로 바뀝니다. 포인터를 보려면 함께하는 분들도 3.3.0으로 업데이트하세요.",
   "pub_date": "2027-01-01T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v3.2.0/NovelTagMaker-3.2.0-x64.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHBVVlRTdjRzS0hidEhNVUJwNkpINHNxelN6d291eFEzelhYMnYrWm5KVDVpbUQ2WU5seXZIT2lyMmx3bDhyOG5tc2k5UHJMTFQvUWR5L2ROUHpud01IazBIUis5SFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA4NDI4CWZpbGU6656c642kIO2DnOq3uCDshozshKQg7LaU7LKo6riwIDJfMy4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjMuMi4wCmpEMnFCZlJRTm45Q1lFNmIyME1FY1dzaHlXL3dUM2pkK0EwQU50RnE3aVRsb21USlQyNUZjS2FvaWhPZVkrYUxoWCtNenNFT2p3NCt2djI4OGt4WUJRPT0K"
+      "url": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v3.3.0/NovelTagMaker-3.3.0-x64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHBVVlRTdjRzS0tESXhnNmZjWXNRUTVidGlxMmhGeFlUWGhNVkNNTDhYWVdKLzE3TmFCa0h2YmJRUkd2aEtrZHVKbW5QTk1lbUxnbEZUYVo5NlpVdjhKVWhUZHp4cmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA5MDk2CWZpbGU6656c642kIO2DnOq3uCDshozshKQg7LaU7LKo6riwIDJfMy4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjMuMy4wCnFPU2RkTnJ0cU11eTFiYnZRSk5SeHJXbGJBeFpMT0ExdGdNdjVYOFZxemVMSzZYUFFwNWtOMHZoWVZxZnJmamhZTzlqcGtnVU1EVXJXeUxtSzJmYkNnPT0K"
     }
   }
 }
