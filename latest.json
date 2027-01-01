@@ -1,10 +1,20 @@
 {
-  "latestVersion": "1.2.0",
+  "latestVersion": "2.0.0",
   "downloadUrl": "https://guest-of-kim.github.io/Novel-Tag-Maker/",
   "releaseNotes": [
-    "선택한 분류의 태그 전체를 스크롤로 확인할 수 있습니다.",
-    "뽑은 태그 3개가 목록 맨 위에 고정됩니다. 분류를 바꾸면 이전 결과가 지워집니다."
+    "Tauri와 WebView2로 전환해 설치 용량을 줄였습니다.",
+    "2.0부터 새 버전이 나오면 앱 안에서 업데이트를 선택해 설치할 수 있습니다.",
+    "1.x 사용자는 이번 버전을 직접 설치해 주세요. 기존 앱과 별도로 설치됩니다."
   ],
   "publishedAt": "2027-01-01",
-  "installer": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v1.2.0/NovelTagMaker-1.2.0-x64.exe"
+  "installer": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v2.0.0/NovelTagMaker-2.0.0-x64.exe",
+  "version": "2.0.0",
+  "notes": "Tauri와 WebView2로 전환해 설치 용량을 줄였습니다.\n2.0부터 새 버전이 나오면 앱 안에서 업데이트를 선택해 설치할 수 있습니다.\n1.x 사용자는 이번 버전을 직접 설치해 주세요. 기존 앱과 별도로 설치됩니다.",
+  "pub_date": "2027-01-01T00:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v2.0.0/NovelTagMaker-2.0.0-x64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHBVVlRTdjRzS08xVHUzTHJ3TXJOang3RVhZOENzU2tSNjRnWDZ6L3Jxd0hLVDBaZktMc2h0NUxlQnRKcG9yUXpHcGxrRDV1NHRBaDF0VS9Ca1lZWVNNcVpWN0R5bGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkzNDkwCWZpbGU6656c642kIO2DnOq3uCDshozshKQg7LaU7LKo6riwIDJfMi4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4wClNFTGFBRHY3UXpTa3Q5VytvRkpzSnFGT2R0U2ZZWW5uRnlDdmt6czdkMzFlc20wVWVQcnpWRDZkMU1EOHh1bC9vTUtpZmc5d2FlY2trR0FRd2pqbkJBPT0K"
+    }
+  }
 }
