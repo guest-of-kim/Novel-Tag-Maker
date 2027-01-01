@@ -1,20 +1,20 @@
 {
-  "latestVersion": "3.0.0",
+  "latestVersion": "3.1.0",
   "downloadUrl": "https://guest-of-kim.github.io/Novel-Tag-Maker/",
   "releaseNotes": [
-    "온라인 방에서 6자리 코드로 최대 6명이 함께 추첨할 수 있습니다.",
-    "준비한 태그는 서버에서 추첨하며 다른 참가자에게는 결과만 공개됩니다.",
-    "방장은 개별 리롤과 다음 판 준비를 할 수 있습니다. 오프라인 기능도 그대로 사용할 수 있습니다."
+    "목록과 추천 결과에서 태그를 클릭하면 바로 복사됩니다.",
+    "온라인에서 입력 개수를 확인하고 방장이 룰렛을 한 칸씩 돌릴 수 있습니다.",
+    "태그별 과반수 투표로 리롤을 결정합니다. 함께할 친구들도 3.1.0으로 업데이트해 주세요."
   ],
   "publishedAt": "2027-01-01",
-  "installer": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v3.0.0/NovelTagMaker-3.0.0-x64.exe",
-  "version": "3.0.0",
-  "notes": "온라인 방에서 6자리 코드로 최대 6명이 함께 추첨할 수 있습니다.\n준비한 태그는 서버에서 추첨하며 다른 참가자에게는 결과만 공개됩니다.\n방장은 개별 리롤과 다음 판 준비를 할 수 있습니다. 오프라인 기능도 그대로 사용할 수 있습니다.",
+  "installer": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v3.1.0/NovelTagMaker-3.1.0-x64.exe",
+  "version": "3.1.0",
+  "notes": "목록과 추천 결과에서 태그를 클릭하면 바로 복사됩니다.\n온라인에서 입력 개수를 확인하고 방장이 룰렛을 한 칸씩 돌릴 수 있습니다.\n태그별 과반수 투표로 리롤을 결정합니다. 함께할 친구들도 3.1.0으로 업데이트해 주세요.",
   "pub_date": "2027-01-01T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v3.0.0/NovelTagMaker-3.0.0-x64.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHBVVlRTdjRzS0R0ekVRbjZISnZmcXQ0NSsvdWd5am9IUStvNlU2VGU0SSsvUVhUUWd6QUllVW9WT2JzTGd2aW03RXpWanBpQXZCN1VMdndkSEVEek1zSGUrdGptQVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA2NzAxCWZpbGU6656c642kIO2DnOq3uCDshozshKQg7LaU7LKo6riwIDJfMy4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjMuMC4wCk5xbDRpakdDai90TDdETXhZbWJWaUxqWHArb0RXRnNlaDYxTGMxZ29MeVcrRmhRUkltQTk3d1hZT1ZoVWs2c0xRY01iWitLbDJjaElWL3dmZU5yTUJBPT0K"
+      "url": "https://github.com/guest-of-kim/Novel-Tag-Maker/releases/download/v3.1.0/NovelTagMaker-3.1.0-x64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHBVVlRTdjRzS0VKN0xEd3hqVkNXaUZtc0paZ1BxSHdmamM0L0tWNFVXaWNJNlZHbUZLS1BlcnRNKzgyWTJUOEhDZ1JvUG9ubkp4QkdjZXZ6YmRvSWkrMTcxa0Q4RUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA3NzIwCWZpbGU6656c642kIO2DnOq3uCDshozshKQg7LaU7LKo6riwIDJfMy4xLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjMuMS4wCkNpbGlLSzBaVFF4L295cUJWUHpTUEF1TlpkdURxSktkWkZFc1dLR1FHeEZ6ZVNVTDlURGFNemc2VldlM2dZSjR4NFE5WjlaZFBhZ0xkdm1OWWtsY0JnPT0K"
     }
   }
 }
